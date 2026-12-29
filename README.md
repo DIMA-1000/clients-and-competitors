@@ -29,6 +29,11 @@ The owner receives automatic reports, and hears about it when new
 competitors, new opportunities or a new market segment appear.
 This is already implemented in the working prototypes.
 
+## Platforms
+
+Designed to work with Google Maps, Instagram, TikTok and other major
+platforms.
+
 ## Planned features
 
 - Positive and negative comment collection
