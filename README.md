@@ -15,6 +15,20 @@ They collect data over HTTP, RSS and APIs and read web pages in fractions
 of a second. A database with millions of data records has already been
 built.
 
+## Example scenario
+
+A business owner picks a topic or a market segment, for example 10,000
+potential clients to analyse. The agents then watch it automatically:
+
+- comments in new trending areas
+- comments about competitors
+- competitor websites and product updates
+- competitor strengths and weaknesses
+
+The owner receives automatic reports, and hears about it when new
+competitors, new opportunities or a new market segment appear.
+This is already implemented in the working prototypes.
+
 ## Planned features
 
 - Positive and negative comment collection
