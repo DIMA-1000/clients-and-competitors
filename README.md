@@ -31,8 +31,10 @@ This is already implemented in the working prototypes.
 
 ## Sources
 
-Designed to work with Google Maps, the state company register, company
-websites, Instagram, TikTok and other sources.
+We analyse state registers and public databases, company websites, and what
+those companies publish on Instagram and TikTok. We also use Google Maps,
+other databases and sources, and the client's own data, such as Google
+Analytics.
 
 ## Planned features
 
