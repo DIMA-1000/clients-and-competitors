@@ -29,10 +29,11 @@ The owner receives automatic reports, and hears about it when new
 competitors, new opportunities or a new market segment appear.
 This is already implemented in the working prototypes.
 
-## Platforms
+## Sources
 
-Designed to work with Google Maps, Instagram, TikTok and other major
-platforms.
+Designed to work with Google Maps, the state company register, company
+websites, Instagram, TikTok and other major platforms: open sources, and
+closed sources where access has been granted.
 
 ## Planned features
 
