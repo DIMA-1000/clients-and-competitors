@@ -8,6 +8,9 @@ Running a business needs more powerful tools. This platform is designed to
 run several hundred agents that collect up to 2,000 comments, find new
 competitors and potential clients, and do it automatically every day.
 
+These resources are for a single client. As the load grows, the resources
+in use scale with it.
+
 ## Working prototypes
 
 This is not just an idea: there are working prototypes with 130 agents.
