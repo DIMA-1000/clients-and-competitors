@@ -1,4 +1,4 @@
-# Competitors & Clients
+# Clients & Competitors
 
 A regular AI assistant is convenient for daily conversations and single
 tasks. Ask it to study a product on a marketplace such as the App Store,
