@@ -32,8 +32,7 @@ This is already implemented in the working prototypes.
 ## Sources
 
 Designed to work with Google Maps, the state company register, company
-websites, Instagram, TikTok and other major platforms: open sources, and
-closed sources where access has been granted.
+websites, Instagram, TikTok and other sources.
 
 ## Planned features
 
